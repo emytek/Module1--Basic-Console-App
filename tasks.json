@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Title": "Buy groceries",
+    "IsCompleted": false,
+    "DueDate": null
+  },
+  {
+    "Id": 2,
+    "Title": "Finish homework",
+    "IsCompleted": true,
+    "DueDate": null
+  },
+  {
+    "Id": 3,
+    "Title": "Code a project",
+    "IsCompleted": true,
+    "DueDate": null
+  },
+  {
+    "Id": 4,
+    "Title": "Play football",
+    "IsCompleted": false,
+    "DueDate": null
+  }
+]
